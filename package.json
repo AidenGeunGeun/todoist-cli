@@ -41,7 +41,7 @@
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/AidenGeunGeun/aidens-setup.git",
+        "url": "git+https://github.com/AidenGeunGeun/agent-tools.git",
         "directory": "packages/todoist-cli"
     },
     "keywords": [
