@@ -1,0 +1,55 @@
+{
+    "name": "@opencode/todoist-cli",
+    "version": "0.1.0",
+    "description": "Minimal JSON-first Todoist CLI for AI agents",
+    "type": "module",
+    "main": "./dist/cli.js",
+    "types": "./dist/cli.d.ts",
+    "bin": {
+        "todoist-cli": "./dist/cli.js"
+    },
+    "exports": {
+        ".": {
+            "types": "./dist/cli.d.ts",
+            "import": "./dist/cli.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "files": [
+        "dist/",
+        "skill/",
+        "README.md",
+        "AGENTS.md",
+        "LICENSE",
+        ".env.example"
+    ],
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "scripts": {
+        "build": "tsc",
+        "typecheck": "tsc --noEmit",
+        "clean": "rm -rf dist",
+        "test": "vitest run",
+        "prepublishOnly": "npm run build"
+    },
+    "devDependencies": {
+        "@types/node": "^25.1.0",
+        "typescript": "^5.9.3",
+        "vitest": "^4.1.0"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/AidenGeunGeun/aidens-setup.git",
+        "directory": "packages/todoist-cli"
+    },
+    "keywords": [
+        "todoist",
+        "agent",
+        "cli",
+        "json",
+        "tasks",
+        "projects"
+    ]
+}
