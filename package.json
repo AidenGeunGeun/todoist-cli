@@ -1,5 +1,5 @@
 {
-    "name": "@opencode/todoist-cli",
+    "name": "@skybluejacket/todoist-cli",
     "version": "0.1.0",
     "description": "Minimal JSON-first Todoist CLI for AI agents",
     "type": "module",
@@ -41,8 +41,7 @@
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/AidenGeunGeun/agent-tools.git",
-        "directory": "packages/todoist-cli"
+        "url": "git+https://github.com/AidenGeunGeun/todoist-cli.git"
     },
     "keywords": [
         "todoist",
