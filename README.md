@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src=".github/assets/hero.png" alt="todoist-cli hero" width="100%">
+
 # todoist-cli
 
 **Todoist, shaped for AI agents.**
